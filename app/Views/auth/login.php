@@ -22,7 +22,7 @@ $isApple = in_array($platform, [
     <link href="https://getbootstrap.com/docs/5.3/examples/cover/cover.css" rel="stylesheet">
     <?= $this->include('main-css/index'); ?>
     <link href="<?= base_url(); ?>assets_public/css/JawiDubai.css" rel="stylesheet">
-    <link href="<?= base_url(); ?>assets_public/fonts/HwpSansMono/HwpSansMono.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/gh/hafizulwanandaputra/hwp-mono-font@main/dist/HwpSansMono/HwpSansMono.css" rel="stylesheet">
     <link href="<?= base_url(); ?>assets_public/fonts/Roboto/Roboto.css" rel="stylesheet">
     <link href="<?= base_url(); ?>assets_public/fontawesome/css/all.css" rel="stylesheet">
     <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
