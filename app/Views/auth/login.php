@@ -25,7 +25,7 @@ $isApple = in_array($platform, [
     <link href="https://cdn.jsdelivr.net/gh/hafizulwanandaputra/hwp-mono-font@main/dist/HwpSansMono/HwpSansMono.css" rel="stylesheet">
     <link href="<?= base_url(); ?>assets_public/fonts/Roboto/Roboto.css" rel="stylesheet">
     <link href="<?= base_url(); ?>assets_public/fontawesome/css/all.css" rel="stylesheet">
-    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.1.0.min.js"></script>
     <script>
         (() => {
             'use strict'
